@@ -1,0 +1,44 @@
+STATIONERY_TYCOON_SAVE_V1
+player=Meherin
+business=My Stationery Shop
+difficulty=EASY
+day=3
+totalDays=25
+goal=30000.0
+money=14148.0
+reputation=59.650000000000134
+revenue=3908.0
+profit=-39.0
+marketingToday=0.0
+ITEM|PackagedItem|1001|Notebook|35.0|60.0|60.0|35.0|22
+ITEM|PackagedItem|1002|Pen|4.0|10.0|10.0|4.0|62
+ITEM|PackagedItem|1003|Pencil|3.0|8.0|8.0|3.0|22
+ITEM|PackagedItem|1004|Eraser|2.0|7.0|7.0|2.0|23
+ITEM|DamageableItem|1005|Geometry Box|70.0|120.0|120.0|70.0|4
+ITEM|DamageableItem|1006|Art Paper|8.0|15.0|15.0|8.0|25
+ITEM|DamageableItem|1007|Marker|17.0|30.0|30.0|17.0|31
+ITEM|DamageableItem|1008|Glue|12.0|30.0|25.0|12.0|18
+STAFF|SalesAssistant|Moriom|150
+STAFF|Cashier|Arifa|120
+STAFF|Manager|Mim|250
+STAFF|SalesAssistant|Megha|150
+UPGRADE|SHELVES|0
+UPGRADE|COUNTER|0
+UPGRADE|STORAGE|0
+REPORT|1|Heavy Rain - Fewer customers come out and paper gets damp (more damage).|24|24|0|0|0|0|69|1350.0|703.0|124.0|770.0|0.0|-247.0|12810.0|54.80000000000007
+REPORT|2|Heavy Rain - Fewer customers come out and paper gets damp (more damage).|25|25|0|0|0|0|85|2558.0|1376.0|54.0|920.0|0.0|208.0|14148.0|59.650000000000134
+LOYALTY|false|0
+REVIEW|Day 1 - Nusrat (Student): 5 stars. Good quality stationery.
+REVIEW|Day 1 - Tania (Student): 5 stars. Good quality stationery.
+REVIEW|Day 1 - Nusrat (Office): 5 stars. Good quality stationery.
+REVIEW|Day 1 - Farhana (Student): 5 stars. Friendly shop, I will come again.
+REVIEW|Day 1 - Mim (Office): 5 stars. Everything I needed was here.
+REVIEW|Day 1 - Mim (Student): 5 stars. Fair price and fast service!
+REVIEW|Day 2 - Nusrat (Student): 5 stars. Fair price and fast service!
+REVIEW|Day 2 - Nusrat (Student): 5 stars. Good quality stationery.
+REVIEW|Day 2 - Ayesha (Office): 5 stars. Friendly shop, I will come again.
+REVIEW|Day 2 - Tanvir (Student): 5 stars. Good quality stationery.
+REVIEW|Day 2 - Rafi (Office): 5 stars. Good quality stationery.
+REVIEW|Day 2 - Nabila (Office): 5 stars. Good quality stationery.
+REVIEW|Day 2 - Arif (Student): 5 stars. Everything I needed was here.
+REVIEW|Day 2 - Rahim (Student): 5 stars. Good quality stationery.
